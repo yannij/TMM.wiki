@@ -1,8 +1,8 @@
 Welcome to the TMM wiki!
 
 ## TODO
+* improve the view/edit template to use the magritte description
 * provide a one-many relationship example
-* improve to view/edit template to use the magritte description
 * provide a configuration setting to cache the Mustache templates
 * upload file to filesystem
 * upload file (save content in mongo)
