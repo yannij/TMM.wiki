@@ -8,3 +8,4 @@ Welcome to the TMM wiki!
 * upload file (save content in mongo)
 * export CSV
 * export PDF
+* explore usage of Slots
