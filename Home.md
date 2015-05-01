@@ -9,3 +9,4 @@ Welcome to the TMM wiki!
 * export CSV
 * export PDF
 * explore usage of Slots
+* mongo aggregation example - http://docs.mongodb.org/manual/aggregation/
